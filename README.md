@@ -36,5 +36,5 @@ Works smoothly on:
 📱 Mobile
 📟 Tablet
 
-Developer
+Web Developer
 -Sanjay Kumar
