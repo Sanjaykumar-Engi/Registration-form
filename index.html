@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+
+    <h1>Registration Form</h1>
+
+    <form id="registrationForm" oninput="checkForm()">
+
+        <table>
+
+            <!-- Name -->
+            <tr>
+                <td>Name :</td>
+                <td>
+                    <input type="text"
+                           id="name"
+                           placeholder="Enter your name"
+                           oninput="validateName()">
+
+                    <span id="nameError" class="error"></span>
+                </td>
+            </tr>
+
+            <!-- Email -->
+            <tr>
+                <td>Email :</td>
+                <td>
+                    <input type="email"
+                           id="email"
+                           placeholder="Enter your email"
+                           oninput="validateEmail()">
+
+                    <span id="emailError" class="error"></span>
+                </td>
+            </tr>
+
+            <!-- Password -->
+            <tr>
+                <td>Password :</td>
+
+                <td>
+                    <input type="password"
+                           id="myInput"
+                           placeholder="Enter your password"
+                           oninput="validatePassword()">
+
+                    <span id="passwordError" class="error"></span>
+                </td>
+
+                <td>
+                    <input type="checkbox" onclick="togglePassword()">
+                    Show Password
+                </td>
+            </tr>
+
+            <!-- Confirm Password -->
+            <tr>
+                <td>Confirm Password :</td>
+
+                <td>
+                    <input type="password"
+                           id="confirmPassword"
+                           placeholder="Confirm your password"
+                           oninput="validateConfirmPassword()">
+
+                    <span id="confirmPasswordError" class="error"></span>
+                </td>
+
+                 <td>
+                    <input type="checkbox" onclick="toggleConfirmPassword()">
+                    Show Password
+                </td>
+            </tr>
+
+            <!-- Register -->
+            <tr>
+                <td colspan="2">
+                    <input type="submit"
+                           id="submitBtn"
+                           value="Register"
+                           disabled>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+<script src="script.js"></script>
+</div>
+</body>
+</html>
