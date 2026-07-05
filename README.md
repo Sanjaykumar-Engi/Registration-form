@@ -28,5 +28,13 @@ RegistrationForm/
 ├── style.css
 └── script.js
 
+
+📱 Responsive Design
+Works smoothly on:
+
+💻 Desktop
+📱 Mobile
+📟 Tablet
+
 Developer
 -Sanjay Kumar
